@@ -6,11 +6,11 @@
 * Logged in users may log their daily spendings into the plan and view their spending breakdown.
 * Only the user who created the plan can edit and delete the plan.
 
-# Reviews/Tips On Spending Plans
+# Tips On Spending Plans
 
-* Logged in users may leave reviews or tips on other users' created spending plans.
-* Logged in users may edit their reviews or tips.
-* Logged in users may delete their reviews or tips.
+* Logged in users may leave tips on other users' created spending plans.
+* Logged in users may edit their tips.
+* Logged in users may delete their tips.
 
 # Direct Messaging
 
