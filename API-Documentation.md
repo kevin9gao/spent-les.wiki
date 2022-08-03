@@ -20,6 +20,8 @@
 # Spending Plans
 ### GET /plans
   * Returns a list of all spending plans
+### GET /plans/:plan_id
+  * Returns a single spending plan
 ### POST /plans
   * Creates a new spending plan
 ### PUT /plans/:plan_id
