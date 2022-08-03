@@ -29,6 +29,16 @@
 ### Delete /plans/:plan_id
   * Deletes the plan with plan_id
 
+# Spendings
+### GET /spendings/:spending_id
+  * Returns a single spending (i.e. one transaction log)
+### POST /spendings
+  * Creates a new spending
+### PUT /spendings/:spending_id
+  * Updates a spending
+### Delete /spendings/:spending_id
+  * Deletes the spending with spending_id
+
 # Tips
 ### GET /tips/:tip_id
   * Returns tip with tip_id
