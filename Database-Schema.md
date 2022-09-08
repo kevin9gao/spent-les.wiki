@@ -1,1 +1,1 @@
-![spent-les database schema](https://user-images.githubusercontent.com/100536560/182496361-dc233438-807f-42f7-9a94-1573208a1416.png)
+![spent-les database schema](https://user-images.githubusercontent.com/100536560/189028713-6f82ebf8-78c1-47d9-b29d-4546222e9d35.png)
